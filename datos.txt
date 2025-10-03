@@ -1,0 +1,7 @@
+Nombres: Angel Alfredo
+Apellidos: Garcia Corona
+Edad: 19 anos
+Estatura: 176 cm
+Telefono: 9672870567
+Genero: Hombre
+
